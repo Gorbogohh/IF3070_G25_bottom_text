@@ -1,0 +1,140 @@
+{
+  "seed": 3070,
+  "train_rows": 10306,
+  "validation_rows": 2577,
+  "features": 68,
+  "grid": [
+    {
+      "model": "scratch_ols",
+      "lam": 0.0,
+      "MAE": 1.340383649781326,
+      "RMSE": 1.7029253319731799,
+      "R2": 0.9408404843788861
+    },
+    {
+      "model": "scratch_l2",
+      "lam": 0.001,
+      "MAE": 1.340627084180656,
+      "RMSE": 1.7032279227178846,
+      "R2": 0.9408194585453203
+    },
+    {
+      "model": "scratch_l2",
+      "lam": 0.01,
+      "MAE": 1.3443885546151149,
+      "RMSE": 1.7081085536793885,
+      "R2": 0.9404798067407257
+    },
+    {
+      "model": "scratch_l2",
+      "lam": 0.1,
+      "MAE": 1.4151564493623705,
+      "RMSE": 1.8030434609424881,
+      "R2": 0.9336798059889165
+    },
+    {
+      "model": "scratch_l1",
+      "lam": 0.001,
+      "MAE": 1.341051597891438,
+      "RMSE": 1.7034661898400072,
+      "R2": 0.9408028996768337
+    },
+    {
+      "model": "scratch_l1",
+      "lam": 0.01,
+      "MAE": 1.3533475379430027,
+      "RMSE": 1.7186934546431722,
+      "R2": 0.9397398450954194
+    },
+    {
+      "model": "scratch_l1",
+      "lam": 0.1,
+      "MAE": 1.4883261460757384,
+      "RMSE": 1.8967227349074125,
+      "R2": 0.9266092886135212
+    }
+  ],
+  "comparisons": [
+    {
+      "model": "scratch_ols",
+      "lam": 0.0,
+      "MAE": 1.340383649781326,
+      "RMSE": 1.7029253319731799,
+      "R2": 0.9408404843788861,
+      "fit_seconds": 8.001733882003464,
+      "warnings": [],
+      "save_load_exact": true,
+      "iterations": 700431,
+      "converged": true,
+      "stationarity": 9.999881621055785e-09,
+      "algorithm": "batch GD"
+    },
+    {
+      "model": "sklearn_ols",
+      "lam": 0.0,
+      "MAE": 1.340383640513505,
+      "RMSE": 1.7029253170523957,
+      "R2": 0.9408404854155803,
+      "fit_seconds": 0.045373925007879734,
+      "warnings": [],
+      "save_load_exact": true
+    },
+    {
+      "model": "scratch_l2",
+      "lam": 0.001,
+      "MAE": 1.340627084180656,
+      "RMSE": 1.7032279227178846,
+      "R2": 0.9408194585453203,
+      "fit_seconds": 1.7458298159763217,
+      "warnings": [],
+      "save_load_exact": true,
+      "iterations": 149557,
+      "converged": true,
+      "stationarity": 9.999722556874004e-09,
+      "algorithm": "batch GD"
+    },
+    {
+      "model": "sklearn_l2",
+      "lam": 0.001,
+      "MAE": 1.3406270764727926,
+      "RMSE": 1.7032279134242414,
+      "R2": 0.9408194591911562,
+      "fit_seconds": 0.015684523968957365,
+      "warnings": [],
+      "save_load_exact": true
+    },
+    {
+      "model": "scratch_l1",
+      "lam": 0.001,
+      "MAE": 1.341051597891438,
+      "RMSE": 1.7034661898400072,
+      "R2": 0.9408028996768337,
+      "fit_seconds": 0.9087084580678493,
+      "warnings": [],
+      "save_load_exact": true,
+      "iterations": 55282,
+      "converged": true,
+      "stationarity": 9.998659666178874e-09,
+      "algorithm": "proximal batch GD (not basic subgradient)"
+    },
+    {
+      "model": "sklearn_l1",
+      "lam": 0.001,
+      "MAE": 1.3410515953177875,
+      "RMSE": 1.703466186719806,
+      "R2": 0.9408028998936937,
+      "fit_seconds": 0.9466320580104366,
+      "warnings": [],
+      "save_load_exact": true
+    }
+  ],
+  "selected": "sklearn_ols",
+  "selected_lambda": 0.0,
+  "selection": "minimum holdout RMSE across six models; no test labels",
+  "penalty_mapping": "Ridge alpha=n*lambda; Lasso alpha=lambda",
+  "gaps": {
+    "ols": 3.544467115546013e-05,
+    "l2": 7.567477439351933e-06,
+    "l1": 2.053175222727077e-06
+  }
+}
