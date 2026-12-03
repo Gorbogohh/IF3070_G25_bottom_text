@@ -3,3 +3,6 @@ __pycache__/
 .ipynb_checkpoints/
 data/
 .DS_Store
+# knn.npz menyimpan data latih yang sudah diproses (KNN = lazy learner); dibuat ulang oleh notebook
+*.npz
+!output/part_preprocessing_knn_nb/naive_bayes.npz
