@@ -1,0 +1,6 @@
+Model,ROC AUC,Accuracy,Precision,Recall,F1,Depth,Leaves,Fit time (s)
+Scratch C4.5 (early stopping),0.965,0.9003,0.9048,0.8958,0.9002,15,72,1.2254
+Scratch C4.5 (REP),0.9165,0.9196,0.9301,0.9082,0.919,23,78,3.3914
+sklearn ID3 (entropy),0.9102,0.9078,0.9062,0.9107,0.9084,17,273,0.2036
+sklearn C4.5 (entropy + ccp_alpha),0.9615,0.9084,0.9063,0.9119,0.9091,10,40,0.1964
+sklearn CART (gini),0.9184,0.9084,0.9083,0.9094,0.9089,19,379,0.2486
