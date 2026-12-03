@@ -1,0 +1,14 @@
+kelompok,n,error_rate
+semua,8021,0.05772347587582596
+usia_domain = -1 (tidak diketahui),1211,0.06028075970272502
+usia_domain diketahui,6810,0.05726872246696035
+indeks_google = 0,3720,0.06397849462365592
+indeks_google = 1,4301,0.05231341548477098
+peringkat_halaman = 0,2080,0.035096153846153846
+peringkat_halaman = 1,575,0.0817391304347826
+peringkat_halaman = 2,709,0.09590973201692525
+peringkat_halaman = 3,1011,0.10385756676557864
+peringkat_halaman = 4,1098,0.0546448087431694
+peringkat_halaman = 5,784,0.0625
+ada nilai kosong (>=1 fitur),3073,0.06117800195248942
+tanpa nilai kosong,4948,0.055578011317704124
